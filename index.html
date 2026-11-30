@@ -201,6 +201,18 @@ button{font-family:inherit;font-size:inherit;color:inherit;background:none;borde
   background:#F4EFE3;color:#9A8555;
 }
 .exit-badge + .badge{margin-left:6px}
+.exit-info{
+  margin-top:8px;padding:8px 11px;border-radius:10px;
+  background:#FAF7EE;border:1px solid #EDE4CE;
+  display:flex;flex-direction:column;gap:4px;
+  font-size:12px;line-height:1.4;color:#6E5C34;
+}
+.exit-info-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.exit-info-tag{
+  font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:5px;
+  background:#EFE4C8;color:#7D6530;flex:0 0 auto;
+}
+.exit-info-meta{font-variant-numeric:tabular-nums;font-weight:600}
 
 /* ---------- 목록 ---------- */
 main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
@@ -515,12 +527,33 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
     return false;
   }
 
-  /* 종목코드별로 네상지·전량매도가 마지막으로 나온 시각을 청산 기준점으로 잡습니다. */
+  function exitTags(comment) {
+    if (!comment) return [];
+    var tags = [];
+    if (comment.indexOf('네상지') !== -1 || comment.indexOf('ㄴㅅㅈ') !== -1) tags.push('네상지');
+    if (comment.indexOf('네서청') !== -1 || comment.indexOf('ㄴㅅㅊ') !== -1) tags.push('네서청');
+    if (comment.indexOf('전량매도') !== -1) tags.push('전량매도');
+    return tags;
+  }
+
+  /* 종목코드별로 네상지·네서청·전량매도 이력과 마지막 청산 시각을 함께 계산합니다. */
   function buildExits(records) {
     var map = {};
+    var events = {};
     records.slice().sort(function (a, b) { return a.ts - b.ts; }).forEach(function (r) {
-      if (r.code && isExitComment(r.comment)) map[r.code] = r.ts;
+      if (r.code && isExitComment(r.comment)) {
+        map[r.code] = r.ts;
+        if (!events[r.code]) events[r.code] = [];
+        events[r.code].push({
+          ts: r.ts,
+          date: r.date,
+          time: r.time,
+          priceAtComment: r.priceAtComment,
+          tags: exitTags(r.comment)
+        });
+      }
     });
+    state.exitEvents = events;
     return map;
   }
 
@@ -713,6 +746,24 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
         Math.abs(rate).toFixed(1) + '% 하락 · 추가매수 기회</div>';
     }
     var exited = isExited(r);
+    var ownTags = exitTags(r.comment);
+    var badgeLabel = ownTags.length ? ownTags.join('·') : '네상지·네서청·전량매도';
+    var otherExits = (r.code && state.exitEvents && state.exitEvents[r.code])
+      ? state.exitEvents[r.code].filter(function (ev) { return ev.ts !== r.ts; })
+      : [];
+    var exitInfoHTML = '';
+    if (otherExits.length) {
+      exitInfoHTML = '<div class="exit-info">' +
+        otherExits.map(function (ev) {
+          var mmdd = ev.date ? ev.date.slice(5).replace('-', '.') : '';
+          var ptxt = ev.priceAtComment ? ' · ' + price(ev.priceAtComment) + '원' : '';
+          return '<div class="exit-info-row">' +
+            '<span class="exit-info-tag">' + esc(ev.tags.join('·')) + '</span>' +
+            '<span class="exit-info-meta">' + esc(mmdd + (ev.time ? ' ' + ev.time : '') + ptxt) + '</span>' +
+          '</div>';
+        }).join('') +
+      '</div>';
+    }
     var isOppCard = (state.tab === 'opp' && isOpp(r)) ? ' is-opp' : '';
 
     return '' +
@@ -720,7 +771,7 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
         oppFlag +
         '<div class="card-head">' +
           '<span class="when">' + esc(fullDateLabel(r.date)) + '<span class="dot"></span><span class="t">' + esc(r.time || '—') + '</span></span>' +
-          (exited ? '<span class="exit-badge" title="네상지·네서청·전량매도 이후 시점">네상지·네서청·전량매도</span>' : '') +
+          (exited ? '<span class="exit-badge" title="네상지·네서청·전량매도 기록 있음">' + esc(badgeLabel) + '</span>' : '') +
           (r.market ? '<span class="badge ' + marketClass(r.market) + '">' + esc(r.market) + '</span>' : '') +
         '</div>' +
         '<div class="title-row">' +
@@ -728,6 +779,7 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
           (r.code ? '<span class="code">' + esc(r.code) + '</span>' : '') +
         '</div>' +
         (r.comment ? '<p class="quote"><span class="qm">“</span>' + esc(r.comment) + '<span class="qm">”</span></p>' : '') +
+        exitInfoHTML +
         '<div class="prices">' +
           '<div class="pcol past">' +
             '<span class="plabel">당시 주가 · ' + esc(r.time || '') + '</span>' +
