@@ -4,10 +4,17 @@
 
 - 앱: `index.html` (아이폰 사파리 · 홈 화면 추가 지원)
 - 데이터: `data.json` (정기 감시 작업이 새 기록을 추가해 push하면 자동 반영)
-- 오프라인: `sw.js` (`sarangbang-stocks-v1`, 네트워크 우선 · `data.json`은 항상 `no-store`)
+- 오프라인: `sw.js` (`sarangbang-stocks-v2`, 네트워크 우선 · `data.json`은 항상 `no-store`)
 - 아이콘: `icon.svg`, `icon-180.png`, `icon-192.png`, `icon-512.png`
 - 검색 엔진 노출 차단: `<meta name="robots" content="noindex, nofollow">`
-- 미리보기: `preview.png` (390×844 모바일 화면)
+- 미리보기: `preview.png`, `preview-opportunity.png` (390×844 모바일 화면)
+
+## 추가매수 기회 탭
+
+- `전체 기록` / `추가매수 기회` 두 탭으로 나누어 봅니다.
+- 추가매수 기회 = `(latestPrice - priceAtComment) / priceAtComment * 100 <= -5`인 기록.
+- 같은 종목코드에 `네상지`·`ㄴㅅㅈ`·`전량매도`가 적힌 **마지막** 기록 시각을 청산 기준점으로 보고, 그 시각 이전(포함) 기록은 기회에서 제외합니다. `전체 기록` 탭에서는 계속 보이며 `네상지·전량매도` 배지로 구분합니다.
+- 정렬은 `하락률순`(기본) / `최신순` 전환.
 
 ## 로컬 미리보기
 

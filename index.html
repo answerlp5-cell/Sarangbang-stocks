@@ -163,6 +163,44 @@ button{font-family:inherit;font-size:inherit;color:inherit;background:none;borde
 .chip[aria-pressed="true"] .n{color:rgba(255,255,255,.62)}
 .chips.kw .chip{height:29px;padding:0 11px;font-size:12.5px;background:transparent}
 .chips.kw .chip[aria-pressed="true"]{background:#2C3E52;border-color:#2C3E52}
+.chips[hidden]{display:none}
+
+/* ---------- 주요 탭 ---------- */
+.tabs{display:flex;gap:4px;margin:0 0 10px;padding:4px;border-radius:14px;background:rgba(21,32,46,.055)}
+.tab{
+  flex:1 1 0;min-width:0;
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  height:37px;border-radius:10px;white-space:nowrap;
+  font-size:13.5px;font-weight:700;letter-spacing:-.25px;color:#5A6877;
+  transition:background .18s ease,color .18s ease,box-shadow .18s ease,transform .12s ease;
+}
+.tab:active{transform:scale(.985)}
+.tab .n{font-size:11px;font-weight:800;color:#98A1AC;font-variant-numeric:tabular-nums;letter-spacing:0}
+.tab[aria-selected="true"]{
+  background:var(--surface);color:var(--navy);
+  box-shadow:0 1px 2px rgba(21,32,46,.06),0 4px 12px -8px rgba(21,32,46,.5);
+}
+.tab[aria-selected="true"] .n{color:var(--accent)}
+.tab.opp[aria-selected="true"]{color:var(--down)}
+.tab.opp[aria-selected="true"] .n{color:var(--down)}
+
+/* ---------- 추가매수 기회 표시 ---------- */
+.opp-flag{
+  display:inline-flex;align-items:center;gap:5px;
+  margin:0 0 9px;padding:4px 9px 4px 8px;border-radius:8px;
+  background:#EAF0FC;color:#2F6BD8;
+  font-size:11px;font-weight:800;letter-spacing:-.1px;font-variant-numeric:tabular-nums;
+}
+.opp-flag svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.opp-flag.strong{background:#DBE6FA;color:#1E4FB0}
+.card.is-opp{border-color:#DCE4F2;box-shadow:0 1px 2px rgba(21,32,46,.035),0 10px 22px -18px rgba(47,107,216,.55)}
+.exit-badge{
+  margin-left:auto;flex:0 0 auto;
+  font-size:9.5px;font-weight:800;letter-spacing:.2px;
+  padding:3px 6px;border-radius:6px;
+  background:#F4EFE3;color:#9A8555;
+}
+.exit-badge + .badge{margin-left:6px}
 
 /* ---------- 목록 ---------- */
 main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
@@ -338,6 +376,10 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
   </header>
 
   <div class="toolbar" id="toolbar">
+    <div class="tabs" role="tablist" aria-label="보기 선택">
+      <button class="tab" id="tabAll" type="button" role="tab" aria-selected="true" data-tab="all">전체 기록<span class="n" id="tabAllN">0</span></button>
+      <button class="tab opp" id="tabOpp" type="button" role="tab" aria-selected="false" data-tab="opp">추가매수 기회<span class="n" id="tabOppN">0</span></button>
+    </div>
     <div class="search">
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.2 4.2"/></svg>
       <input id="q" type="search" inputmode="search" autocomplete="off" autocorrect="off" spellcheck="false"
@@ -346,6 +388,7 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
         <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
+    <div class="chips" id="sortChips" role="group" aria-label="정렬" hidden></div>
     <div class="chips" id="dateChips" role="group" aria-label="날짜 필터"></div>
     <div class="chips kw" id="kwChips" role="group" aria-label="키워드 필터"></div>
   </div>
@@ -362,6 +405,7 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
     </div>
     <footer class="page-foot">
       <span>댓글에 언급된 종목을 그 시각 주가와 함께 남기는 개인 기록장입니다.</span><br>
+      <span>추가매수 기회 = 댓글 시점가 대비 5% 이상 하락 · 네상지·전량매도 기록 이후 건은 제외.</span><br>
       <span>최근 확인가는 기록 시점의 시세이며 실시간 시세가 아닙니다<span class="sep">·</span>투자 권유가 아닙니다.</span>
     </footer>
   </main>
@@ -379,10 +423,16 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
   var KEYWORDS = ['분매', '네서청', '네상지', '매수', '매도', '추매', '익절', '손절', '모아가기', '장기보유', '물타기', '신규'];
   var KEYWORD_ORDER = KEYWORDS.slice();
 
-  var state = { records: [], q: '', date: 'all', kw: 'all', loading: true, error: false };
+  /* 추가매수 기회: 댓글 시점가 대비 5% 이상 하락한 종목 */
+  var OPP_DROP = -5.0;
+  /* 네상지·전량매도로 청산된 건은 기회에서 제외 */
+  var EXIT_KEYWORDS = ['네상지', 'ㄴㅅㅈ', '전량매도'];
+
+  var state = { records: [], q: '', date: 'all', kw: 'all', tab: 'all', oppSort: 'rate', oppCount: 0, exits: {}, loading: true, error: false };
 
   var $ = function (id) { return document.getElementById(id); };
-  var elQ = $('q'), elClear = $('clearQ'), elDateChips = $('dateChips'), elKwChips = $('kwChips');
+  var elQ = $('q'), elClear = $('clearQ'), elDateChips = $('dateChips'), elKwChips = $('kwChips'), elSortChips = $('sortChips');
+  var elTabAll = $('tabAll'), elTabOpp = $('tabOpp'), elTabAllN = $('tabAllN'), elTabOppN = $('tabOppN');
   var elCards = $('cards'), elCaption = $('listCaption'), elFiltered = $('listFiltered');
   var elTotal = $('statTotal'), elToday = $('statToday'), elTodayLabel = $('todayLabel');
   var elBanner = $('banner'), elRefresh = $('refreshBtn'), elToolbar = $('toolbar');
@@ -451,6 +501,44 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
     };
   }
 
+  /* ---------- 추가매수 기회 계산 ---------- */
+  function rateOf(r) {
+    if (!r.priceAtComment || !r.latestPrice) return null;
+    return (r.latestPrice - r.priceAtComment) / r.priceAtComment * 100;
+  }
+
+  function isExitComment(text) {
+    var s = String(text || '');
+    for (var i = 0; i < EXIT_KEYWORDS.length; i++) {
+      if (s.indexOf(EXIT_KEYWORDS[i]) !== -1) return true;
+    }
+    return false;
+  }
+
+  /* 종목코드별로 네상지·전량매도가 마지막으로 나온 시각을 청산 기준점으로 잡습니다. */
+  function buildExits(records) {
+    var map = {};
+    records.slice().sort(function (a, b) { return a.ts - b.ts; }).forEach(function (r) {
+      if (r.code && isExitComment(r.comment)) map[r.code] = r.ts;
+    });
+    return map;
+  }
+
+  function isExited(r) {
+    return !!(r.code && state.exits[r.code] && r.ts <= state.exits[r.code]);
+  }
+
+  function isOpp(r) {
+    var rate = rateOf(r);
+    return rate !== null && rate <= OPP_DROP && !isExited(r);
+  }
+
+  function countOpp() {
+    var n = 0;
+    state.records.forEach(function (r) { if (isOpp(r)) n++; });
+    return n;
+  }
+
   function loadData() {
     state.loading = true;
     elRefresh.classList.add('spin');
@@ -465,6 +553,7 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
       .then(function (data) {
         var raw = Array.isArray(data) ? data : (data && Array.isArray(data.records) ? data.records : []);
         state.records = raw.map(normalize).filter(Boolean).sort(function (a, b) { return b.ts - a.ts; });
+        state.exits = buildExits(state.records);
         state.loading = false;
         state.error = false;
         elBanner.classList.remove('show');
@@ -525,10 +614,39 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
     container.querySelectorAll('.chip').forEach(function (btn) {
       btn.addEventListener('click', function () {
         state[key] = btn.getAttribute('data-value');
-        if (key === 'date') buildDateChips(); else buildKwChips();
+        if (key === 'date') buildDateChips();
+        else if (key === 'kw') buildKwChips();
+        else if (key === 'oppSort') buildSortChips();
         renderList();
       });
     });
+  }
+
+  function buildSortChips() {
+    var html = chip('rate', '하락률순', null, state.oppSort) + chip('newest', '최신순', null, state.oppSort);
+    elSortChips.innerHTML = html;
+    bindChips(elSortChips, 'oppSort');
+  }
+
+  /* ---------- 탭 ---------- */
+  function syncTabs() {
+    var onAll = state.tab === 'all';
+    elTabAll.setAttribute('aria-selected', String(onAll));
+    elTabOpp.setAttribute('aria-selected', String(!onAll));
+    elDateChips.hidden = !onAll;
+    elSortChips.hidden = onAll;
+  }
+
+  function setTab(tab) {
+    if (state.tab === tab) return;
+    state.tab = tab;
+    if (tab === 'opp') state.date = 'all';
+    syncTabs();
+    buildDateChips();
+    buildSortChips();
+    buildKwChips();
+    renderList();
+    try { elToolbar.scrollIntoView({ block: 'nearest' }); } catch (e) {}
   }
 
   /* ---------- 렌더 ---------- */
@@ -540,7 +658,8 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
 
   function filtered() {
     var q = state.q.trim().toLowerCase();
-    return state.records.filter(function (r) {
+    var rows = state.records.filter(function (r) {
+      if (state.tab === 'opp' && !isOpp(r)) return false;
       if (state.date !== 'all' && r.date !== state.date) return false;
       if (state.kw !== 'all' && r.comment.indexOf(state.kw) === -1) return false;
       if (q) {
@@ -549,6 +668,10 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
       }
       return true;
     });
+    if (state.tab === 'opp' && state.oppSort === 'rate') {
+      rows.sort(function (a, b) { return (rateOf(a) - rateOf(b)) || (b.ts - a.ts); });
+    }
+    return rows;
   }
 
   function marketClass(m) {
@@ -581,10 +704,23 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
 
     var checked = r.latestCheckedAt ? ' · ' + esc(r.latestCheckedAt) : '';
 
+    var rate = rateOf(r);
+    var oppFlag = '';
+    if (state.tab === 'opp' && isOpp(r)) {
+      var strong = rate <= -10 ? ' strong' : '';
+      oppFlag = '<div class="opp-flag' + strong + '" title="추가매수 기회">' +
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v13M6.5 12.5L12 18l5.5-5.5"/></svg>' +
+        Math.abs(rate).toFixed(1) + '% 하락 · 추가매수 기회</div>';
+    }
+    var exited = isExited(r);
+    var isOppCard = (state.tab === 'opp' && isOpp(r)) ? ' is-opp' : '';
+
     return '' +
-      '<article class="card">' +
+      '<article class="card' + isOppCard + '">' +
+        oppFlag +
         '<div class="card-head">' +
           '<span class="when">' + esc(fullDateLabel(r.date)) + '<span class="dot"></span><span class="t">' + esc(r.time || '—') + '</span></span>' +
+          (exited ? '<span class="exit-badge" title="네상지·전량매도 이후 시점">네상지·전량매도</span>' : '') +
           (r.market ? '<span class="badge ' + marketClass(r.market) + '">' + esc(r.market) + '</span>' : '') +
         '</div>' +
         '<div class="title-row">' +
@@ -631,12 +767,20 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
     }
 
     if (!rows.length) {
-      elCaption.textContent = state.records.length ? '조건에 맞는 기록이 없어요' : '아직 기록이 없어요';
+      var oppMode = state.tab === 'opp';
+      var hasRecords = !!state.records.length;
+      elCaption.textContent = oppMode
+        ? (state.oppCount ? '조건에 맞는 종목이 없어요' : '추가매수 기회 종목이 없어요')
+        : (hasRecords ? '조건에 맞는 기록이 없어요' : '아직 기록이 없어요');
       elFiltered.textContent = '';
-      elCards.innerHTML = '<div class="empty"><div class="ico">🗒️</div><h3>' +
-        (state.records.length ? '조건을 바꿔 보세요' : '첫 기록을 기다리는 중') + '</h3><p>' +
-        (state.records.length ? '검색어나 날짜·키워드 필터를 조정해 보세요.' : '사랑방 댓글에 종목이 오르면 자동으로 기록됩니다.') +
-        '</p>' + (state.records.length ? '<button type="button" id="resetBtn">필터 초기화</button>' : '') + '</div>';
+      elCards.innerHTML = '<div class="empty"><div class="ico">' + (oppMode ? '📉' : '🗒️') + '</div><h3>' +
+        (oppMode
+          ? (state.oppCount ? '조건을 바꿔 보세요' : '-5% 이상 하락 종목이 아직 없어요')
+          : (hasRecords ? '조건을 바꿔 보세요' : '첫 기록을 기다리는 중')) + '</h3><p>' +
+        (oppMode
+          ? (state.oppCount ? '검색어나 키워드 필터를 조정해 보세요.' : '댓글 시점가 대비 5% 이상 하락하고, 네상지·전량매도 이후가 아닌 기록만 모아 보여드립니다.')
+          : (hasRecords ? '검색어나 날짜·키워드 필터를 조정해 보세요.' : '사랑방 댓글에 종목이 오르면 자동으로 기록됩니다.')) +
+        '</p>' + ((oppMode ? state.oppCount : hasRecords) ? '<button type="button" id="resetBtn">필터 초기화</button>' : '') + '</div>';
       var rs = $('resetBtn');
       if (rs) rs.addEventListener('click', function () {
         state.q = ''; elQ.value = ''; elClear.classList.remove('show');
@@ -646,10 +790,18 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
       return;
     }
 
-    elCaption.innerHTML = '최근 기록 <b>' + rows.length + '</b>건';
-    elFiltered.textContent = (state.date === 'all' && state.kw === 'all' && !state.q.trim())
-      ? '최신순'
-      : '전체 ' + state.records.length + '건 중';
+    if (state.tab === 'opp') {
+      var hasFilter = state.kw !== 'all' || !!state.q.trim();
+      elCaption.innerHTML = '추가매수 기회 <b>' + rows.length + '</b>건';
+      elFiltered.textContent = hasFilter
+        ? '전체 ' + state.oppCount + '건 중'
+        : (state.oppSort === 'rate' ? '하락률순' : '최신순');
+    } else {
+      elCaption.innerHTML = '최근 기록 <b>' + rows.length + '</b>건';
+      elFiltered.textContent = (state.date === 'all' && state.kw === 'all' && !state.q.trim())
+        ? '최신순'
+        : '전체 ' + state.records.length + '건 중';
+    }
     elCards.innerHTML = rows.map(cardHTML).join('');
   }
 
@@ -661,9 +813,18 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
     elTodayLabel.textContent = fullDateLabel(today);
   }
 
+  function renderCounts() {
+    state.oppCount = countOpp();
+    elTabAllN.textContent = state.records.length;
+    elTabOppN.textContent = state.oppCount;
+  }
+
   function renderAll() {
     renderStats();
+    renderCounts();
+    syncTabs();
     buildDateChips();
+    buildSortChips();
     buildKwChips();
     renderList();
   }
@@ -672,6 +833,8 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
   }
 
   /* ---------- 이벤트 ---------- */
+  elTabAll.addEventListener('click', function () { setTab('all'); });
+  elTabOpp.addEventListener('click', function () { setTab('opp'); });
   elQ.addEventListener('input', function () {
     state.q = elQ.value;
     elClear.classList.toggle('show', !!elQ.value);
