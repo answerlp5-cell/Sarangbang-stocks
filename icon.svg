@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="사랑방 종목 기록장">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#213B5B"/>
+      <stop offset="0.55" stop-color="#152940"/>
+      <stop offset="1" stop-color="#0E1B2B"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF3E1"/>
+      <stop offset="1" stop-color="#EFE3C9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="140" cy="96" r="150" fill="#7FA8C9" opacity="0.12"/>
+  <rect x="132" y="120" width="248" height="272" rx="30" fill="url(#card)"/>
+  <rect x="132" y="120" width="14" height="272" rx="7" fill="#D9C8A2"/>
+  <rect x="176" y="166" width="168" height="14" rx="7" fill="#152940" opacity="0.45"/>
+  <rect x="176" y="200" width="112" height="14" rx="7" fill="#152940" opacity="0.28"/>
+  <path d="M176 344 L222 306 L258 322 L306 268 L340 240"
+        fill="none" stroke="#2E8B62" stroke-width="16"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="340" cy="240" r="13" fill="#2E8B62"/>
+</svg>
