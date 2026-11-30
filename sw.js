@@ -9,7 +9,7 @@
 */
 'use strict';
 
-var CACHE_NAME = 'sarangbang-stocks-v2';
+var CACHE_NAME = 'sarangbang-stocks-v3';
 var NAV_TIMEOUT = 4000; /* 문서 요청 네트워크 대기 한도(ms) */
 var DATA_KEY = './data.json';
 var APP_SHELL = [
