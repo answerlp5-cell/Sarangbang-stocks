@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 14:47",
+  "updatedAt": "2026-11-30 15:25",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -39,14 +39,14 @@
       "time": "10:02",
       "articleId": 6838,
       "articleTitle": "대한민국 최고의 주식 사랑방(26/11/30)",
-      "name": "한화에어로스페이스",
-      "code": "012450",
-      "market": "KOSPI",
+      "name": "하나에어로",
+      "code": "271160",
+      "market": "KOSDAQ",
       "comment": "하나에어로 분매",
-      "priceAtComment": 673000,
-      "latestPrice": 678500,
-      "latestCheckedAt": "2026-11-30 14:44",
-      "priceBasis": "1분봉"
+      "priceAtComment": 5470,
+      "latestPrice": 5360,
+      "latestCheckedAt": "2026-11-30 15:25",
+      "priceBasis": "네이버 1분봉"
     },
     {
       "date": "2026-11-30",
