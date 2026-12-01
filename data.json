@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-01 11:56",
+  "updatedAt": "2026-12-01 14:51",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-01",
+      "time": "14:46",
+      "articleId": 6843,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/1)",
+      "name": "디티에스",
+      "code": "0015M0",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 디티에스 조금씩 모아가기",
+      "priceAtComment": 9140,
+      "latestPrice": 9200,
+      "latestCheckedAt": "2026-12-01 14:49",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-01",
       "time": "10:11",
