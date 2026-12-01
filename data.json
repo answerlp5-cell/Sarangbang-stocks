@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-11-30 15:25",
+  "updatedAt": "2026-12-01 09:11",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-01",
+      "time": "09:09",
+      "articleId": 6843,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/1)",
+      "name": "하나에어로",
+      "code": "271160",
+      "market": "KOSDAQ",
+      "comment": "하나에어로 네서청",
+      "priceAtComment": 6580,
+      "latestPrice": 6580,
+      "latestCheckedAt": "2026-12-01 09:11",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-11-30",
       "time": "13:06",
