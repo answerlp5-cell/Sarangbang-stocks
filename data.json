@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-01 09:11",
+  "updatedAt": "2026-12-01 09:16",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-01",
+      "time": "09:12",
+      "articleId": 6843,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/1)",
+      "name": "인텔리빅스",
+      "code": "420610",
+      "market": "KOSDAQ",
+      "comment": "인텔리빅스 분매",
+      "priceAtComment": 8750,
+      "latestPrice": 8670,
+      "latestCheckedAt": "2026-12-01 09:16",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-01",
       "time": "09:09",
