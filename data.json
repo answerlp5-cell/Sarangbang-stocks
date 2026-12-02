@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-02 11:31",
+  "updatedAt": "2026-12-02 13:56",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-02",
+      "time": "13:52",
+      "articleId": 6848,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/2)",
+      "name": "플레이디",
+      "code": "237820",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 플레이디 조금씩 모아가기",
+      "priceAtComment": 2395,
+      "latestPrice": 2395,
+      "latestCheckedAt": "2026-12-02 13:56",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-02",
       "time": "11:26",
