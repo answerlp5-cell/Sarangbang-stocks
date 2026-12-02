@@ -1,11 +1,39 @@
 {
-  "updatedAt": "2026-12-01 15:43",
+  "updatedAt": "2026-12-02 09:12",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-02",
+      "time": "09:08",
+      "articleId": 6848,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/2)",
+      "name": "멜콘",
+      "code": "179880",
+      "market": "KOSDAQ",
+      "comment": "멜콘 분매",
+      "priceAtComment": 10390,
+      "latestPrice": 10360,
+      "latestCheckedAt": "2026-12-02 09:12",
+      "priceBasis": "1분봉"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "09:06",
+      "articleId": 6848,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/2)",
+      "name": "하나에어로",
+      "code": "271160",
+      "market": "KOSDAQ",
+      "comment": "하나에어로 전량매도",
+      "priceAtComment": 7420,
+      "latestPrice": 7470,
+      "latestCheckedAt": "2026-12-02 09:12",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-01",
       "time": "14:46",
