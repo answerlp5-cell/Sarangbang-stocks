@@ -1,11 +1,39 @@
 {
-  "updatedAt": "2026-12-02 09:35",
+  "updatedAt": "2026-12-02 11:31",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-02",
+      "time": "11:26",
+      "articleId": 6848,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/2)",
+      "name": "삼성전자",
+      "code": "005930",
+      "market": "KOSPI",
+      "comment": "삼전 하닉 전량매도. 이후에 오르던 말던 더 나은 주식이나 스몰캡 노리는 전술로 가겠습니다",
+      "priceAtComment": 197400,
+      "latestPrice": 196600,
+      "latestCheckedAt": "2026-12-02 11:31",
+      "priceBasis": "1분봉"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "11:26",
+      "articleId": 6848,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/2)",
+      "name": "SK하이닉스",
+      "code": "000660",
+      "market": "KOSPI",
+      "comment": "삼전 하닉 전량매도. 이후에 오르던 말던 더 나은 주식이나 스몰캡 노리는 전술로 가겠습니다",
+      "priceAtComment": 1296000,
+      "latestPrice": 1295000,
+      "latestCheckedAt": "2026-12-02 11:31",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-02",
       "time": "09:08",
