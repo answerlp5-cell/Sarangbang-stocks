@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-04 09:09",
+  "updatedAt": "2026-12-04 09:31",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-04",
+      "time": "09:29",
+      "articleId": 6856,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/4)",
+      "name": "한싹",
+      "code": "430690",
+      "market": "KOSDAQ",
+      "comment": "한싹 전량매도",
+      "priceAtComment": 5040,
+      "latestPrice": 4865,
+      "latestCheckedAt": "2026-12-04 09:31",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-04",
       "time": "09:07",
