@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 12:15",
+  "updatedAt": "2026-12-04 14:09",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -940,8 +940,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 메쥬 조금씩 모아가기",
       "priceAtComment": 15680,
-      "latestPrice": 15290,
-      "latestCheckedAt": "2026-12-03 15:45",
+      "latestPrice": 14070,
+      "latestCheckedAt": "2026-12-04 14:09",
       "priceBasis": "5분봉"
     },
     {
