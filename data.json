@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 14:09",
+  "updatedAt": "2026-12-04 14:56",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -114,8 +114,8 @@
       "market": "KOSDAQ",
       "comment": "멜콘 분매",
       "priceAtComment": 10390,
-      "latestPrice": 9730,
-      "latestCheckedAt": "2026-12-04 11:56",
+      "latestPrice": 9340,
+      "latestCheckedAt": "2026-12-04 14:56",
       "priceBasis": "1분봉"
     },
     {
