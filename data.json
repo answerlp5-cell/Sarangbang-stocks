@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 11:56",
+  "updatedAt": "2026-12-04 12:06",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -58,8 +58,8 @@
       "market": "KOSDAQ",
       "comment": "한패스 분매",
       "priceAtComment": 3955,
-      "latestPrice": 3885,
-      "latestCheckedAt": "2026-12-03 15:45",
+      "latestPrice": 3755,
+      "latestCheckedAt": "2026-12-04 12:06",
       "priceBasis": "1분봉"
     },
     {
