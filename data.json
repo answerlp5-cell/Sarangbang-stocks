@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 12:06",
+  "updatedAt": "2026-12-04 12:15",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -184,8 +184,8 @@
       "market": "KOSDAQ",
       "comment": "인텔리빅스 분매",
       "priceAtComment": 8750,
-      "latestPrice": 8400,
-      "latestCheckedAt": "2026-12-03 15:45",
+      "latestPrice": 7830,
+      "latestCheckedAt": "2026-12-04 12:15",
       "priceBasis": "1분봉"
     },
     {
@@ -590,8 +590,8 @@
       "market": "KOSDAQ",
       "comment": "인텔리빅스 분매",
       "priceAtComment": 13320,
-      "latestPrice": 8400,
-      "latestCheckedAt": "2026-12-03 15:45",
+      "latestPrice": 7830,
+      "latestCheckedAt": "2026-12-04 12:15",
       "priceBasis": "5분봉"
     },
     {
@@ -604,8 +604,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 인텔리빅스 조금씩 모아가기",
       "priceAtComment": 11720,
-      "latestPrice": 8400,
-      "latestCheckedAt": "2026-12-03 15:45",
+      "latestPrice": 7830,
+      "latestCheckedAt": "2026-12-04 12:15",
       "priceBasis": "5분봉"
     },
     {
