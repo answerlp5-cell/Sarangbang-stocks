@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-07 10:06",
+  "updatedAt": "2026-12-07 12:01",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-07",
+      "time": "11:56",
+      "articleId": 6859,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/7)",
+      "name": "대신정보통신",
+      "code": "020180",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 대신정보통신 조금씩 모아가기",
+      "priceAtComment": 3875,
+      "latestPrice": 3915,
+      "latestCheckedAt": "2026-12-07 12:01",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-07",
       "time": "09:03",
