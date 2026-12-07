@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 09:36",
+  "updatedAt": "2026-12-07 10:06",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -240,8 +240,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 영광와이케이엠씨 조금씩 모아가기",
       "priceAtComment": 6970,
-      "latestPrice": 6990,
-      "latestCheckedAt": "2026-12-04 15:44",
+      "latestPrice": 6530,
+      "latestCheckedAt": "2026-12-07 10:06",
       "priceBasis": "1분봉"
     },
     {
@@ -786,8 +786,8 @@
       "market": "KOSDAQ",
       "comment": "에스와이스틸텍 분매",
       "priceAtComment": 1630,
-      "latestPrice": 1571,
-      "latestCheckedAt": "2026-12-04 15:44",
+      "latestPrice": 1542,
+      "latestCheckedAt": "2026-12-07 10:06",
       "priceBasis": "5분봉"
     },
     {
