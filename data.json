@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-08 10:21",
+  "updatedAt": "2026-12-08 13:04",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-08",
+      "time": "13:01",
+      "articleId": 6864,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/8)",
+      "name": "케이피항공산업",
+      "code": "288180",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 케이피항공산업 조금씩 모아가기",
+      "priceAtComment": 6400,
+      "latestPrice": 6430,
+      "latestCheckedAt": "2026-12-08 13:04",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-08",
       "time": "10:18",
