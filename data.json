@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-08 09:07",
+  "updatedAt": "2026-12-08 10:21",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-08",
+      "time": "10:18",
+      "articleId": 6864,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/8)",
+      "name": "브리지텍",
+      "code": "064480",
+      "market": "KOSDAQ",
+      "comment": "브리지텍 네서청",
+      "priceAtComment": 2865,
+      "latestPrice": 2825,
+      "latestCheckedAt": "2026-12-08 10:21",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-08",
       "time": "09:05",
