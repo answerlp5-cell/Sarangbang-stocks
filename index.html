@@ -617,9 +617,10 @@ main{padding:2px 16px calc(env(safe-area-inset-bottom) + 34px)}
   }
 
   function buildKwChips() {
+    var base = (state.tab === 'opp') ? state.records.filter(isOpp) : state.records;
     var present = [];
     KEYWORD_ORDER.forEach(function (k) {
-      var n = state.records.filter(function (r) { return r.comment.indexOf(k) !== -1; }).length;
+      var n = base.filter(function (r) { return r.comment.indexOf(k) !== -1; }).length;
       if (n > 0) present.push({ k: k, n: n });
     });
     if (state.kw !== 'all' && !present.some(function (p) { return p.k === state.kw; })) state.kw = 'all';
