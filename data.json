@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-07 15:45",
+  "updatedAt": "2026-12-08 09:07",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-08",
+      "time": "09:05",
+      "articleId": 6864,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/8)",
+      "name": "인스피언",
+      "code": "465480",
+      "market": "KOSDAQ",
+      "comment": "인스피언 전량매도",
+      "priceAtComment": 6270,
+      "latestPrice": 6270,
+      "latestCheckedAt": "2026-12-08 09:07",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-07",
       "time": "11:56",
