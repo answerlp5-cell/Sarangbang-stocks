@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-09 10:18",
+  "updatedAt": "2026-12-09 12:40",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-09",
+      "time": "12:38",
+      "articleId": 6869,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/9)",
+      "name": "아이티센엔텍",
+      "code": "010280",
+      "market": "KOSDAQ",
+      "comment": "아이티센엔텍 전량매도, 인내는 보상",
+      "priceAtComment": 9230,
+      "latestPrice": 9240,
+      "latestCheckedAt": "2026-12-09 12:40",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-09",
       "time": "10:10",
