@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-09 14:07",
+  "updatedAt": "2026-12-09 14:41",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-09",
+      "time": "14:35",
+      "articleId": 6869,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/9)",
+      "name": "NEW",
+      "code": "160550",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 NEW 조금씩 모아가기",
+      "priceAtComment": 1210,
+      "latestPrice": 1218,
+      "latestCheckedAt": "2026-12-09 14:41",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-09",
       "time": "12:38",
