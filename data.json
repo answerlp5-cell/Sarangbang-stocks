@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 12:40",
+  "updatedAt": "2026-12-09 14:07",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -30,8 +30,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 분매",
       "priceAtComment": 8250,
-      "latestPrice": 8100,
-      "latestCheckedAt": "2026-12-09 10:18",
+      "latestPrice": 7810,
+      "latestCheckedAt": "2026-12-09 14:07",
       "priceBasis": "1분봉"
     },
     {
@@ -142,8 +142,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 전량매도",
       "priceAtComment": 9420,
-      "latestPrice": 7840,
-      "latestCheckedAt": "2026-12-08 15:44",
+      "latestPrice": 7810,
+      "latestCheckedAt": "2026-12-09 14:07",
       "priceBasis": "1분봉"
     },
     {
@@ -254,8 +254,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 전량매도",
       "priceAtComment": 7420,
-      "latestPrice": 7840,
-      "latestCheckedAt": "2026-12-08 15:44",
+      "latestPrice": 7810,
+      "latestCheckedAt": "2026-12-09 14:07",
       "priceBasis": "1분봉"
     },
     {
@@ -296,8 +296,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 네상지",
       "priceAtComment": 6940,
-      "latestPrice": 7840,
-      "latestCheckedAt": "2026-12-08 15:44",
+      "latestPrice": 7810,
+      "latestCheckedAt": "2026-12-09 14:07",
       "priceBasis": "1분봉"
     },
     {
@@ -324,8 +324,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 네서청",
       "priceAtComment": 6580,
-      "latestPrice": 7840,
-      "latestCheckedAt": "2026-12-08 15:44",
+      "latestPrice": 7810,
+      "latestCheckedAt": "2026-12-09 14:07",
       "priceBasis": "1분봉"
     },
     {
@@ -366,8 +366,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 분매",
       "priceAtComment": 5470,
-      "latestPrice": 7840,
-      "latestCheckedAt": "2026-12-08 15:44",
+      "latestPrice": 7810,
+      "latestCheckedAt": "2026-12-09 14:07",
       "priceBasis": "네이버 1분봉"
     },
     {
