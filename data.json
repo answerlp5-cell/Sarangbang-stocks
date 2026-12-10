@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-10 10:55",
+  "updatedAt": "2026-12-10 11:35",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-10",
+      "time": "11:32",
+      "articleId": 6874,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/10)",
+      "name": "메쥬",
+      "code": "0088M0",
+      "market": "KOSDAQ",
+      "comment": "메쥬 네서청, 가지도 못하는 거 떨어내기",
+      "priceAtComment": 15070,
+      "latestPrice": 15060,
+      "latestCheckedAt": "2026-12-10 11:35",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-10",
       "time": "10:01",
@@ -1136,8 +1150,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 메쥬 조금씩 모아가기",
       "priceAtComment": 15680,
-      "latestPrice": 14100,
-      "latestCheckedAt": "2026-12-09 15:43",
+      "latestPrice": 15060,
+      "latestCheckedAt": "2026-12-10 11:35",
       "priceBasis": "5분봉"
     },
     {
