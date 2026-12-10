@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-10 09:11",
+  "updatedAt": "2026-12-10 09:21",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-10",
+      "time": "09:17",
+      "articleId": 6874,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/10)",
+      "name": "멜콘",
+      "code": "179880",
+      "market": "KOSDAQ",
+      "comment": "멜콘 분매",
+      "priceAtComment": 9670,
+      "latestPrice": 10090,
+      "latestCheckedAt": "2026-12-10 09:21",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-10",
       "time": "09:09",
@@ -282,8 +296,8 @@
       "market": "KOSDAQ",
       "comment": "멜콘 분매",
       "priceAtComment": 10390,
-      "latestPrice": 8930,
-      "latestCheckedAt": "2026-12-09 15:43",
+      "latestPrice": 10090,
+      "latestCheckedAt": "2026-12-10 09:21",
       "priceBasis": "1분봉"
     },
     {
