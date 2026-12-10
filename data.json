@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-10 09:06",
+  "updatedAt": "2026-12-10 09:11",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-10",
+      "time": "09:09",
+      "articleId": 6874,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/10)",
+      "name": "뉴로메카",
+      "code": "348340",
+      "market": "KOSDAQ",
+      "comment": "뉴로메카 네서청. 이런 불효자 주식들은 본절급으로 떨어내겠습니다",
+      "priceAtComment": 19250,
+      "latestPrice": 19250,
+      "latestCheckedAt": "2026-12-10 09:11",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-10",
       "time": "09:05",
