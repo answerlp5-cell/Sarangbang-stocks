@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-10 11:35",
+  "updatedAt": "2026-12-10 13:11",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-10",
+      "time": "13:07",
+      "articleId": 6874,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/10)",
+      "name": "대원미디어",
+      "code": "048910",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 대원미디어 조금씩 모아가기",
+      "priceAtComment": 8010,
+      "latestPrice": 8030,
+      "latestCheckedAt": "2026-12-10 13:11",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-10",
       "time": "11:32",
