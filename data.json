@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 09:10",
+  "updatedAt": "2026-12-11 09:12",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -996,8 +996,8 @@
       "market": "KOSDAQ",
       "comment": "에스와이스틸텍 분매",
       "priceAtComment": 1630,
-      "latestPrice": 1506,
-      "latestCheckedAt": "2026-12-10 15:45",
+      "latestPrice": 1455,
+      "latestCheckedAt": "2026-12-11 09:12",
       "priceBasis": "5분봉"
     },
     {
