@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-10 15:45",
+  "updatedAt": "2026-12-11 09:10",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-11",
+      "time": "09:00",
+      "articleId": 6879,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/11)",
+      "name": "지에스이",
+      "code": "053050",
+      "market": "KOSDAQ",
+      "comment": "지에스이 분매",
+      "priceAtComment": 1670,
+      "latestPrice": 1709,
+      "latestCheckedAt": "2026-12-11 09:10",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-10",
       "time": "13:07",
