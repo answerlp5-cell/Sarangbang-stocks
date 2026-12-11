@@ -1,11 +1,24 @@
 {
-  "updatedAt": "2026-12-11 09:12",
+  "updatedAt": "2026-12-11 10:54",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-11",
+      "time": "10:52",
+      "articleId": 6879,
+      "name": "인텔리빅스",
+      "code": "420610",
+      "market": "코스닥",
+      "comment": "인텔리빅스 전량매도",
+      "priceAtComment": 10100,
+      "latestPrice": 10090,
+      "latestCheckedAt": "2026-12-11 10:54",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-11",
       "time": "09:00",
@@ -422,8 +435,8 @@
       "market": "KOSDAQ",
       "comment": "인텔리빅스 분매",
       "priceAtComment": 8750,
-      "latestPrice": 7910,
-      "latestCheckedAt": "2026-12-10 15:45",
+      "latestPrice": 10090,
+      "latestCheckedAt": "2026-12-11 10:54",
       "priceBasis": "1분봉"
     },
     {
@@ -828,8 +841,8 @@
       "market": "KOSDAQ",
       "comment": "인텔리빅스 분매",
       "priceAtComment": 13320,
-      "latestPrice": 7910,
-      "latestCheckedAt": "2026-12-10 15:45",
+      "latestPrice": 10090,
+      "latestCheckedAt": "2026-12-11 10:54",
       "priceBasis": "5분봉"
     },
     {
@@ -842,8 +855,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 인텔리빅스 조금씩 모아가기",
       "priceAtComment": 11720,
-      "latestPrice": 7910,
-      "latestCheckedAt": "2026-12-10 15:45",
+      "latestPrice": 10090,
+      "latestCheckedAt": "2026-12-11 10:54",
       "priceBasis": "5분봉"
     },
     {
