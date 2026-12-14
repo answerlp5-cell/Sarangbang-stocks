@@ -1,11 +1,53 @@
 {
-  "updatedAt": "2026-12-11 15:45",
+  "updatedAt": "2026-12-14T10:08:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-14",
+      "time": "09:37",
+      "articleId": 6884,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/14)",
+      "name": "나노신소재",
+      "code": "121600",
+      "market": "KOSDAQ",
+      "comment": "나노신소재 네서청",
+      "priceAtComment": 79500,
+      "latestPrice": 81400,
+      "latestCheckedAt": "2026-12-14 10:07",
+      "priceBasis": "1분봉"
+    },
+    {
+      "date": "2026-12-14",
+      "time": "09:08",
+      "articleId": 6884,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/14)",
+      "name": "멜콘",
+      "code": "179880",
+      "market": "KOSDAQ",
+      "comment": "멜콘 네서청",
+      "priceAtComment": 10790,
+      "latestPrice": 10220,
+      "latestCheckedAt": "2026-12-14 10:07",
+      "priceBasis": "1분봉"
+    },
+    {
+      "date": "2026-12-14",
+      "time": "09:08",
+      "articleId": 6884,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/14)",
+      "name": "피스피스스튜디오",
+      "code": "0117P0",
+      "market": "KOSDAQ",
+      "comment": "피스피스스튜디오 분매",
+      "priceAtComment": 4200,
+      "latestPrice": 4135,
+      "latestCheckedAt": "2026-12-14 10:07",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-11",
       "time": "10:52",
@@ -85,8 +127,8 @@
       "market": "KOSDAQ",
       "comment": "멜콘 분매",
       "priceAtComment": 9670,
-      "latestPrice": 9600,
-      "latestCheckedAt": "2026-12-11 15:45",
+      "latestPrice": 10220,
+      "latestCheckedAt": "2026-12-14 10:07",
       "priceBasis": "1분봉"
     },
     {
@@ -365,8 +407,8 @@
       "market": "KOSDAQ",
       "comment": "멜콘 분매",
       "priceAtComment": 10390,
-      "latestPrice": 9600,
-      "latestCheckedAt": "2026-12-11 15:45",
+      "latestPrice": 10220,
+      "latestCheckedAt": "2026-12-14 10:07",
       "priceBasis": "1분봉"
     },
     {
@@ -659,8 +701,8 @@
       "market": "KOSDAQ",
       "comment": "피스피스스튜디오 분매",
       "priceAtComment": 4160,
-      "latestPrice": 3925,
-      "latestCheckedAt": "2026-12-11 15:45",
+      "latestPrice": 4135,
+      "latestCheckedAt": "2026-12-14 10:07",
       "priceBasis": "5분봉"
     },
     {
@@ -1121,8 +1163,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 나노신소재 조금씩 모아가기",
       "priceAtComment": 66500,
-      "latestPrice": 71300,
-      "latestCheckedAt": "2026-12-11 15:45",
+      "latestPrice": 81400,
+      "latestCheckedAt": "2026-12-14 10:07",
       "priceBasis": "5분봉"
     },
     {
