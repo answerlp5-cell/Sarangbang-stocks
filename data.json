@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-14T11:21:00+09:00",
+  "updatedAt": "2026-12-14T12:31:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-14",
+      "time": "12:29",
+      "articleId": 6884,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/14)",
+      "name": "CJ CGV",
+      "code": "079160",
+      "market": "KOSPI",
+      "comment": "CJ CGV 네서청",
+      "priceAtComment": 5670,
+      "latestPrice": 5660,
+      "latestCheckedAt": "2026-12-14 12:30",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-14",
       "time": "11:16",
@@ -995,8 +1009,8 @@
       "market": "KOSPI",
       "comment": "바쁜 직장인은 CJ CGV 조금씩 모아가기",
       "priceAtComment": 5200,
-      "latestPrice": 5430,
-      "latestCheckedAt": "2026-12-11 15:45",
+      "latestPrice": 5660,
+      "latestCheckedAt": "2026-12-14 12:30",
       "priceBasis": "5분봉"
     },
     {
