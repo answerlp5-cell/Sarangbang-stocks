@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-14T10:08:00+09:00",
+  "updatedAt": "2026-12-14T10:25:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-14",
+      "time": "10:22",
+      "articleId": 6884,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/14)",
+      "name": "아주IB투자",
+      "code": "027360",
+      "market": "KOSDAQ",
+      "comment": "아주IB투자 네서청",
+      "priceAtComment": 4005,
+      "latestPrice": 3995,
+      "latestCheckedAt": "2026-12-14 10:24",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-14",
       "time": "09:37",
