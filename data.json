@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:22:00+09:00",
+  "updatedAt": "2026-12-15T12:25:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -50,16 +50,44 @@
     },
     {
       "date": "2026-12-15",
-      "time": "09:03",
+      "time": "09:37",
+      "articleId": 6889,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/15)",
+      "name": "엠비디",
+      "code": "498150",
+      "market": "KOSDAQ",
+      "comment": "엠비디 네상지로 변경",
+      "priceAtComment": 3965,
+      "latestPrice": 3750,
+      "latestCheckedAt": "2026-12-15 12:25",
+      "priceBasis": "1분봉"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "09:36",
+      "articleId": 6889,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/15)",
+      "name": "엠비디",
+      "code": "498150",
+      "market": "KOSDAQ",
+      "comment": "엠비디 네서청",
+      "priceAtComment": 3965,
+      "latestPrice": 3750,
+      "latestCheckedAt": "2026-12-15 12:25",
+      "priceBasis": "1분봉"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "09:02",
       "articleId": 6889,
       "articleTitle": "대한민국 최고의 주식 사랑방(26/12/15)",
       "name": "엠비디",
       "code": "498150",
       "market": "KOSDAQ",
       "comment": "엠비디 분매",
-      "priceAtComment": 3380,
-      "latestPrice": 3670,
-      "latestCheckedAt": "2026-12-15 09:13",
+      "priceAtComment": 3365,
+      "latestPrice": 3750,
+      "latestCheckedAt": "2026-12-15 12:25",
       "priceBasis": "1분봉"
     },
     {
