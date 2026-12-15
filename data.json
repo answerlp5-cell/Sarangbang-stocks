@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:13:00+09:00",
+  "updatedAt": "2026-12-15T10:55:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -100,8 +100,8 @@
       "market": "KOSDAQ",
       "comment": "피스피스스튜디오 분매",
       "priceAtComment": 4200,
-      "latestPrice": 4095,
-      "latestCheckedAt": "2026-12-14 15:50",
+      "latestPrice": 3990,
+      "latestCheckedAt": "2026-12-15 10:55",
       "priceBasis": "1분봉"
     },
     {
@@ -757,8 +757,8 @@
       "market": "KOSDAQ",
       "comment": "피스피스스튜디오 분매",
       "priceAtComment": 4160,
-      "latestPrice": 4095,
-      "latestCheckedAt": "2026-12-14 15:50",
+      "latestPrice": 3990,
+      "latestCheckedAt": "2026-12-15 10:55",
       "priceBasis": "5분봉"
     },
     {
