@@ -1,11 +1,53 @@
 {
-  "updatedAt": "2026-12-15T10:55:00+09:00",
+  "updatedAt": "2026-12-15T12:22:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-15",
+      "time": "11:49",
+      "articleId": 6889,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/15)",
+      "name": "하이스틸",
+      "code": "071090",
+      "market": "KOSPI",
+      "comment": "바쁜 직장인은 하이스틸 조금씩 모아가기",
+      "priceAtComment": 2900,
+      "latestPrice": 2915,
+      "latestCheckedAt": "2026-12-15 12:22",
+      "priceBasis": "1분봉"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "10:39",
+      "articleId": 6889,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/15)",
+      "name": "매드업",
+      "code": "0039P0",
+      "market": "KOSDAQ",
+      "comment": "매드업 전량매도",
+      "priceAtComment": 15880,
+      "latestPrice": 15520,
+      "latestCheckedAt": "2026-12-15 12:22",
+      "priceBasis": "1분봉"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "09:50",
+      "articleId": 6889,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/15)",
+      "name": "NEW",
+      "code": "160550",
+      "market": "KOSDAQ",
+      "comment": "NEW 네서청",
+      "priceAtComment": 1380,
+      "latestPrice": 1358,
+      "latestCheckedAt": "2026-12-15 12:22",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-15",
       "time": "09:03",
@@ -225,8 +267,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 NEW 조금씩 모아가기",
       "priceAtComment": 1210,
-      "latestPrice": 1289,
-      "latestCheckedAt": "2026-12-14 15:50",
+      "latestPrice": 1358,
+      "latestCheckedAt": "2026-12-15 12:22",
       "priceBasis": "1분봉"
     },
     {
