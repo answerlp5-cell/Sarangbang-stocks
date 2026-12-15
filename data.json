@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-14T15:50:00+09:00",
+  "updatedAt": "2026-12-15T09:13:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-15",
+      "time": "09:03",
+      "articleId": 6889,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/15)",
+      "name": "엠비디",
+      "code": "498150",
+      "market": "KOSDAQ",
+      "comment": "엠비디 분매",
+      "priceAtComment": 3380,
+      "latestPrice": 3670,
+      "latestCheckedAt": "2026-12-15 09:13",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-14",
       "time": "12:29",
