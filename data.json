@@ -1,11 +1,53 @@
 {
-  "updatedAt": "2026-12-15T13:24:00+09:00",
+  "updatedAt": "2026-12-15T14:43:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-15",
+      "time": "14:28",
+      "articleId": 6889,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/15)",
+      "name": "풍강",
+      "code": "093380",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 풍강 조금씩 모아가기",
+      "priceAtComment": 2810,
+      "latestPrice": 2845,
+      "latestCheckedAt": "2026-12-15 14:42",
+      "priceBasis": "직전 1분봉(14:18)"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "14:14",
+      "articleId": 6889,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/15)",
+      "name": "코나아이",
+      "code": "052400",
+      "market": "KOSDAQ",
+      "comment": "코나아이 네서청",
+      "priceAtComment": 32750,
+      "latestPrice": 36100,
+      "latestCheckedAt": "2026-12-15 14:42",
+      "priceBasis": "1분봉"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "14:13",
+      "articleId": 6889,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/15)",
+      "name": "덕성",
+      "code": "004830",
+      "market": "KOSPI",
+      "comment": "덕성 전량매도",
+      "priceAtComment": 4600,
+      "latestPrice": 4600,
+      "latestCheckedAt": "2026-12-15 14:42",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-15",
       "time": "13:18",
