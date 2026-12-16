@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:20:00+09:00",
+  "updatedAt": "2026-12-16T09:25:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -323,8 +323,8 @@
       "market": "KOSDAQ",
       "comment": "지에스이 분매",
       "priceAtComment": 1670,
-      "latestPrice": 1619,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 1575,
+      "latestCheckedAt": "2026-12-16 09:25",
       "priceBasis": "1분봉"
     },
     {
