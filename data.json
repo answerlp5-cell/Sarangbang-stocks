@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-16T09:25:00+09:00",
+  "updatedAt": "2026-12-16T10:16:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-16",
+      "time": "10:11",
+      "articleId": 6894,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/16)",
+      "name": "코나아이",
+      "code": "052400",
+      "market": "KOSDAQ",
+      "comment": "코나아이 전량매도",
+      "priceAtComment": 36350,
+      "latestPrice": 35900,
+      "latestCheckedAt": "2026-12-16 10:16",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-16",
       "time": "09:11",
@@ -72,8 +86,8 @@
       "market": "KOSDAQ",
       "comment": "코나아이 네서청",
       "priceAtComment": 32750,
-      "latestPrice": 34700,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 35900,
+      "latestCheckedAt": "2026-12-16 10:16",
       "priceBasis": "1분봉"
     },
     {
