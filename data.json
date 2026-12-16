@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-16T13:51:00+09:00",
+  "updatedAt": "2026-12-16T14:41:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-16",
+      "time": "14:40",
+      "articleId": 6894,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/16)",
+      "name": "에이테크솔루션",
+      "code": "071670",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 에이테크솔루션 조금씩 모아가기",
+      "priceAtComment": 4385,
+      "latestPrice": 4385,
+      "latestCheckedAt": "2026-12-16 14:40",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-16",
       "time": "13:48",
