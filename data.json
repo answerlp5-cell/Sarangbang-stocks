@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-16T12:24:00+09:00",
+  "updatedAt": "2026-12-16T12:55:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-16",
+      "time": "12:51",
+      "articleId": 6894,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/16)",
+      "name": "영광와이케이엠씨",
+      "code": "345290",
+      "market": "KOSDAQ",
+      "comment": "영광와이케이엠씨 네서청",
+      "priceAtComment": 8130,
+      "latestPrice": 8010,
+      "latestCheckedAt": "2026-12-16 12:55",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-16",
       "time": "12:20",
@@ -799,8 +813,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 영광와이케이엠씨 조금씩 모아가기",
       "priceAtComment": 6970,
-      "latestPrice": 7320,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 8010,
+      "latestCheckedAt": "2026-12-16 12:55",
       "priceBasis": "1분봉"
     },
     {
