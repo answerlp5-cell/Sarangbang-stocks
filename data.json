@@ -1,11 +1,39 @@
 {
-  "updatedAt": "2026-12-15T15:41:00+09:00",
+  "updatedAt": "2026-12-16T09:11:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-16",
+      "time": "09:10",
+      "articleId": 6894,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/16)",
+      "name": "안랩",
+      "code": "053800",
+      "market": "KOSDAQ",
+      "comment": "안랩 전량매도",
+      "priceAtComment": 279500,
+      "latestPrice": 279500,
+      "latestCheckedAt": "2026-12-16 09:11",
+      "priceBasis": "1분봉"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "09:07",
+      "articleId": 6894,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/16)",
+      "name": "NEW",
+      "code": "160550",
+      "market": "KOSDAQ",
+      "comment": "NEW 전량매도",
+      "priceAtComment": 1490,
+      "latestPrice": 1413,
+      "latestCheckedAt": "2026-12-16 09:11",
+      "priceBasis": "직전 1분봉(09:05)"
+    },
     {
       "date": "2026-12-15",
       "time": "14:28",
@@ -128,8 +156,8 @@
       "market": "KOSDAQ",
       "comment": "NEW 네서청",
       "priceAtComment": 1380,
-      "latestPrice": 1366,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 1413,
+      "latestCheckedAt": "2026-12-16 09:11",
       "priceBasis": "1분봉"
     },
     {
@@ -379,8 +407,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 NEW 조금씩 모아가기",
       "priceAtComment": 1210,
-      "latestPrice": 1366,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 1413,
+      "latestCheckedAt": "2026-12-16 09:11",
       "priceBasis": "1분봉"
     },
     {
