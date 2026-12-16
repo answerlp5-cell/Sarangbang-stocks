@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:15:00+09:00",
+  "updatedAt": "2026-12-16T15:41:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -16,8 +16,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 에이테크솔루션 조금씩 모아가기",
       "priceAtComment": 4385,
-      "latestPrice": 4385,
-      "latestCheckedAt": "2026-12-16 14:40",
+      "latestPrice": 4670,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -30,8 +30,8 @@
       "market": "KOSPI",
       "comment": "하이스틸 네서청",
       "priceAtComment": 3385,
-      "latestPrice": 3310,
-      "latestCheckedAt": "2026-12-16 13:51",
+      "latestPrice": 3185,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -44,8 +44,8 @@
       "market": "KOSDAQ",
       "comment": "영광와이케이엠씨 네서청",
       "priceAtComment": 8130,
-      "latestPrice": 8010,
-      "latestCheckedAt": "2026-12-16 12:55",
+      "latestPrice": 9510,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -58,8 +58,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 세미티에스 조금씩 모아가기",
       "priceAtComment": 2280,
-      "latestPrice": 2285,
-      "latestCheckedAt": "2026-12-16 12:24",
+      "latestPrice": 2270,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -72,8 +72,8 @@
       "market": "KOSDAQ",
       "comment": "웹스 네서청",
       "priceAtComment": 1380,
-      "latestPrice": 1380,
-      "latestCheckedAt": "2026-12-16 11:44",
+      "latestPrice": 1332,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -86,8 +86,8 @@
       "market": "KOSDAQ",
       "comment": "코나아이 전량매도",
       "priceAtComment": 36350,
-      "latestPrice": 35900,
-      "latestCheckedAt": "2026-12-16 10:16",
+      "latestPrice": 34300,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -100,8 +100,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 브리지텍 조금씩 모아가기",
       "priceAtComment": 2710,
-      "latestPrice": 2745,
-      "latestCheckedAt": "2026-12-16 09:20",
+      "latestPrice": 2700,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -114,8 +114,8 @@
       "market": "KOSDAQ",
       "comment": "안랩 전량매도",
       "priceAtComment": 279500,
-      "latestPrice": 279500,
-      "latestCheckedAt": "2026-12-16 09:11",
+      "latestPrice": 245000,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -128,8 +128,8 @@
       "market": "KOSDAQ",
       "comment": "NEW 전량매도",
       "priceAtComment": 1490,
-      "latestPrice": 1413,
-      "latestCheckedAt": "2026-12-16 09:11",
+      "latestPrice": 1435,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "직전 1분봉(09:05)"
     },
     {
@@ -142,8 +142,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 풍강 조금씩 모아가기",
       "priceAtComment": 2810,
-      "latestPrice": 2850,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 2845,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "직전 1분봉(14:18)"
     },
     {
@@ -156,8 +156,8 @@
       "market": "KOSDAQ",
       "comment": "코나아이 네서청",
       "priceAtComment": 32750,
-      "latestPrice": 35900,
-      "latestCheckedAt": "2026-12-16 10:16",
+      "latestPrice": 34300,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -170,8 +170,8 @@
       "market": "KOSPI",
       "comment": "덕성 전량매도",
       "priceAtComment": 4600,
-      "latestPrice": 4530,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4210,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -184,8 +184,8 @@
       "market": "KOSPI",
       "comment": "화천기계 네서청",
       "priceAtComment": 4280,
-      "latestPrice": 4310,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4015,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -198,8 +198,8 @@
       "market": "KOSDAQ",
       "comment": "네오사피엔스 네상지",
       "priceAtComment": 6560,
-      "latestPrice": 6560,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 6210,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "직전 1분봉(13:13)"
     },
     {
@@ -212,8 +212,8 @@
       "market": "KOSPI",
       "comment": "진양화학 전량매도",
       "priceAtComment": 7300,
-      "latestPrice": 7690,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 7400,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "직전 1분봉(11:53)"
     },
     {
@@ -226,8 +226,8 @@
       "market": "KOSPI",
       "comment": "바쁜 직장인은 하이스틸 조금씩 모아가기",
       "priceAtComment": 2900,
-      "latestPrice": 3310,
-      "latestCheckedAt": "2026-12-16 13:51",
+      "latestPrice": 3185,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -240,8 +240,8 @@
       "market": "KOSDAQ",
       "comment": "매드업 전량매도",
       "priceAtComment": 15880,
-      "latestPrice": 15060,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 13550,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -254,8 +254,8 @@
       "market": "KOSDAQ",
       "comment": "NEW 네서청",
       "priceAtComment": 1380,
-      "latestPrice": 1413,
-      "latestCheckedAt": "2026-12-16 09:11",
+      "latestPrice": 1435,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -268,8 +268,8 @@
       "market": "KOSDAQ",
       "comment": "엠비디 네상지로 변경",
       "priceAtComment": 3965,
-      "latestPrice": 3745,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3580,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -282,8 +282,8 @@
       "market": "KOSDAQ",
       "comment": "엠비디 네서청",
       "priceAtComment": 3965,
-      "latestPrice": 3745,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3580,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -296,8 +296,8 @@
       "market": "KOSDAQ",
       "comment": "엠비디 분매",
       "priceAtComment": 3365,
-      "latestPrice": 3745,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3580,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -310,8 +310,8 @@
       "market": "KOSPI",
       "comment": "CJ CGV 네서청",
       "priceAtComment": 5670,
-      "latestPrice": 5470,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 5330,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -324,8 +324,8 @@
       "market": "KOSPI",
       "comment": "태양금속 네서청",
       "priceAtComment": 4050,
-      "latestPrice": 4215,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4030,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -338,8 +338,8 @@
       "market": "KOSDAQ",
       "comment": "아주IB투자 네서청",
       "priceAtComment": 4005,
-      "latestPrice": 4110,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4010,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -352,8 +352,8 @@
       "market": "KOSDAQ",
       "comment": "나노신소재 네서청",
       "priceAtComment": 79500,
-      "latestPrice": 84200,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 82700,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -366,8 +366,8 @@
       "market": "KOSDAQ",
       "comment": "멜콘 네서청",
       "priceAtComment": 10790,
-      "latestPrice": 10540,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 10890,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -380,8 +380,8 @@
       "market": "KOSDAQ",
       "comment": "피스피스스튜디오 분매",
       "priceAtComment": 4200,
-      "latestPrice": 3900,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3820,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -393,8 +393,8 @@
       "market": "코스닥",
       "comment": "인텔리빅스 전량매도",
       "priceAtComment": 10100,
-      "latestPrice": 12870,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 12830,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -407,8 +407,8 @@
       "market": "KOSDAQ",
       "comment": "지에스이 분매",
       "priceAtComment": 1670,
-      "latestPrice": 1575,
-      "latestCheckedAt": "2026-12-16 09:25",
+      "latestPrice": 1615,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -421,8 +421,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 대원미디어 조금씩 모아가기",
       "priceAtComment": 8010,
-      "latestPrice": 8160,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 7940,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -435,8 +435,8 @@
       "market": "KOSDAQ",
       "comment": "메쥬 네서청, 가지도 못하는 거 떨어내기",
       "priceAtComment": 15070,
-      "latestPrice": 14950,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 15480,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -449,8 +449,8 @@
       "market": "KOSDAQ",
       "comment": "아이티센엔텍 보유금지",
       "priceAtComment": 10880,
-      "latestPrice": 8810,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 7670,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -463,8 +463,8 @@
       "market": "KOSDAQ",
       "comment": "멜콘 분매",
       "priceAtComment": 9670,
-      "latestPrice": 10540,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 10890,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -477,8 +477,8 @@
       "market": "KOSDAQ",
       "comment": "뉴로메카 네서청. 이런 불효자 주식들은 본절급으로 떨어내겠습니다",
       "priceAtComment": 19250,
-      "latestPrice": 20150,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 19290,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -491,8 +491,8 @@
       "market": "KOSDAQ",
       "comment": "펄어비스 네서청",
       "priceAtComment": 35850,
-      "latestPrice": 34050,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 33300,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -505,8 +505,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 NEW 조금씩 모아가기",
       "priceAtComment": 1210,
-      "latestPrice": 1413,
-      "latestCheckedAt": "2026-12-16 09:11",
+      "latestPrice": 1435,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -519,8 +519,8 @@
       "market": "KOSDAQ",
       "comment": "아이티센엔텍 전량매도, 인내는 보상",
       "priceAtComment": 9230,
-      "latestPrice": 8810,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 7670,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -533,8 +533,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 분매",
       "priceAtComment": 8250,
-      "latestPrice": 7130,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 6690,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -547,8 +547,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 플레이디 조금씩 모아가기",
       "priceAtComment": 2590,
-      "latestPrice": 2620,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 2575,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -561,8 +561,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 케이피항공산업 조금씩 모아가기",
       "priceAtComment": 6400,
-      "latestPrice": 7080,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 7090,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -575,8 +575,8 @@
       "market": "KOSDAQ",
       "comment": "브리지텍 네서청",
       "priceAtComment": 2865,
-      "latestPrice": 2745,
-      "latestCheckedAt": "2026-12-16 09:20",
+      "latestPrice": 2700,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -589,8 +589,8 @@
       "market": "KOSDAQ",
       "comment": "인스피언 전량매도",
       "priceAtComment": 6270,
-      "latestPrice": 6230,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 5360,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -603,8 +603,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 대신정보통신 조금씩 모아가기",
       "priceAtComment": 3875,
-      "latestPrice": 4325,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4145,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -617,8 +617,8 @@
       "market": "KOSDAQ",
       "comment": "인스피언 네상지",
       "priceAtComment": 4825,
-      "latestPrice": 6230,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 5360,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -631,8 +631,8 @@
       "market": "KOSDAQ",
       "comment": "인스피언 네서청",
       "priceAtComment": 4825,
-      "latestPrice": 6230,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 5360,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -645,8 +645,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 전량매도",
       "priceAtComment": 9420,
-      "latestPrice": 7130,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 6690,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -659,8 +659,8 @@
       "market": "KOSDAQ",
       "comment": "한싹 전량매도",
       "priceAtComment": 5040,
-      "latestPrice": 5150,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4560,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -673,8 +673,8 @@
       "market": "KOSDAQ",
       "comment": "인스피언 분매",
       "priceAtComment": 3615,
-      "latestPrice": 6230,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 5360,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -687,8 +687,8 @@
       "market": "KOSDAQ",
       "comment": "한패스 분매",
       "priceAtComment": 3955,
-      "latestPrice": 3725,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3870,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -701,8 +701,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 플레이디 조금씩 모아가기",
       "priceAtComment": 2395,
-      "latestPrice": 2620,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 2575,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -715,8 +715,8 @@
       "market": "KOSPI",
       "comment": "삼전 하닉 전량매도. 이후에 오르던 말던 더 나은 주식이나 스몰캡 노리는 전술로 가겠습니다",
       "priceAtComment": 197400,
-      "latestPrice": 171700,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 174000,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -729,8 +729,8 @@
       "market": "KOSPI",
       "comment": "삼전 하닉 전량매도. 이후에 오르던 말던 더 나은 주식이나 스몰캡 노리는 전술로 가겠습니다",
       "priceAtComment": 1296000,
-      "latestPrice": 1155000,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 1176000,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -743,8 +743,8 @@
       "market": "KOSDAQ",
       "comment": "멜콘 분매",
       "priceAtComment": 10390,
-      "latestPrice": 10540,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 10890,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -757,8 +757,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 전량매도",
       "priceAtComment": 7420,
-      "latestPrice": 7130,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 6690,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -771,8 +771,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 디티에스 조금씩 모아가기",
       "priceAtComment": 9140,
-      "latestPrice": 8970,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 11150,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -785,8 +785,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 브리지텍 조금씩 모아가기",
       "priceAtComment": 2410,
-      "latestPrice": 2745,
-      "latestCheckedAt": "2026-12-16 09:20",
+      "latestPrice": 2700,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -799,8 +799,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 네상지",
       "priceAtComment": 6940,
-      "latestPrice": 7130,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 6690,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -813,8 +813,8 @@
       "market": "KOSDAQ",
       "comment": "인텔리빅스 분매",
       "priceAtComment": 8750,
-      "latestPrice": 12870,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 12830,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -827,8 +827,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 네서청",
       "priceAtComment": 6580,
-      "latestPrice": 7130,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 6690,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -841,8 +841,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 영광와이케이엠씨 조금씩 모아가기",
       "priceAtComment": 6970,
-      "latestPrice": 8010,
-      "latestCheckedAt": "2026-12-16 12:55",
+      "latestPrice": 9510,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -855,8 +855,8 @@
       "market": "KOSPI",
       "comment": "한성기업 네상지",
       "priceAtComment": 4240,
-      "latestPrice": 3930,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3745,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -869,8 +869,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 분매",
       "priceAtComment": 5470,
-      "latestPrice": 7130,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 6690,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "네이버 1분봉"
     },
     {
@@ -883,8 +883,8 @@
       "market": "KOSPI",
       "comment": "화천기계 분매",
       "priceAtComment": 3855,
-      "latestPrice": 4310,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4015,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -897,8 +897,8 @@
       "market": "KOSDAQ",
       "comment": "인제니아테라퓨틱스 네서청",
       "priceAtComment": 32350,
-      "latestPrice": 30150,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 28250,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -911,8 +911,8 @@
       "market": "KOSDAQ",
       "comment": "에스피시스템스 네상지 [이미지]",
       "priceAtComment": 4580,
-      "latestPrice": 5120,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4735,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -925,8 +925,8 @@
       "market": "KOSDAQ",
       "comment": "에스피시스템스 네서청",
       "priceAtComment": 4560,
-      "latestPrice": 5120,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4735,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -939,8 +939,8 @@
       "market": "KOSDAQ",
       "comment": "에스피시스템스 분매",
       "priceAtComment": 3585,
-      "latestPrice": 5120,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4735,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -953,8 +953,8 @@
       "market": "KOSDAQ",
       "comment": "한싹 네서청",
       "priceAtComment": 4400,
-      "latestPrice": 5150,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4560,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -967,8 +967,8 @@
       "market": "KOSDAQ",
       "comment": "한싹 분매",
       "priceAtComment": 3965,
-      "latestPrice": 5150,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4560,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -981,8 +981,8 @@
       "market": "KOSDAQ",
       "comment": "빅웨이브로보틱스 네서청",
       "priceAtComment": 23450,
-      "latestPrice": 30000,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 32050,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "1분봉"
     },
     {
@@ -995,8 +995,8 @@
       "market": "KOSDAQ",
       "comment": "인제니아테라퓨틱스 네서청",
       "priceAtComment": 25000,
-      "latestPrice": 30150,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 28250,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1009,8 +1009,8 @@
       "market": "KOSDAQ",
       "comment": "빅웨이브로보틱스 분매",
       "priceAtComment": 20500,
-      "latestPrice": 30000,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 32050,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1023,8 +1023,8 @@
       "market": "KOSDAQ",
       "comment": "노랑풍선 전량매도. 인내는 보상",
       "priceAtComment": 5010,
-      "latestPrice": 4120,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3925,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1037,8 +1037,8 @@
       "market": "KOSDAQ",
       "comment": "피스피스스튜디오 분매",
       "priceAtComment": 4160,
-      "latestPrice": 3900,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3820,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1051,8 +1051,8 @@
       "market": "KOSDAQ",
       "comment": "에스엠 네서청",
       "priceAtComment": 90900,
-      "latestPrice": 94200,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 89200,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1065,8 +1065,8 @@
       "market": "KOSPI",
       "comment": "신세계 네서청",
       "priceAtComment": 288500,
-      "latestPrice": 244000,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 240500,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1079,8 +1079,8 @@
       "market": "KOSDAQ",
       "comment": "노랑풍선 네상지",
       "priceAtComment": 4140,
-      "latestPrice": 4120,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3925,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1093,8 +1093,8 @@
       "market": "KOSPI",
       "comment": "하나투어 전량매도",
       "priceAtComment": 38000,
-      "latestPrice": 30400,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 29800,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1107,8 +1107,8 @@
       "market": "KOSDAQ",
       "comment": "모두투어 전량매도",
       "priceAtComment": 11180,
-      "latestPrice": 9120,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 9060,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1121,8 +1121,8 @@
       "market": "KOSDAQ",
       "comment": "참좋은여행 네서청",
       "priceAtComment": 4575,
-      "latestPrice": 3790,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3750,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1135,8 +1135,8 @@
       "market": "KOSDAQ",
       "comment": "지니언스 전량매도",
       "priceAtComment": 42900,
-      "latestPrice": 72800,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 60500,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1149,8 +1149,8 @@
       "market": "KOSPI",
       "comment": "신세계 분매",
       "priceAtComment": 263500,
-      "latestPrice": 244000,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 240500,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1163,8 +1163,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 삼일기업공사 조금씩 모아가기",
       "priceAtComment": 3320,
-      "latestPrice": 3470,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3475,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1177,8 +1177,8 @@
       "market": "KOSPI",
       "comment": "화천기계 분매",
       "priceAtComment": 3700,
-      "latestPrice": 4310,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4015,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1191,8 +1191,8 @@
       "market": "KOSPI",
       "comment": "하이닉스 130만원 돌파",
       "priceAtComment": 1310000,
-      "latestPrice": 1155000,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 1176000,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1205,8 +1205,8 @@
       "market": "KOSDAQ",
       "comment": "영광 분매",
       "priceAtComment": 11380,
-      "latestPrice": 6660,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 7080,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1219,8 +1219,8 @@
       "market": "KOSDAQ",
       "comment": "인텔리빅스 분매",
       "priceAtComment": 13320,
-      "latestPrice": 12870,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 12830,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1233,8 +1233,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 인텔리빅스 조금씩 모아가기",
       "priceAtComment": 11720,
-      "latestPrice": 12870,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 12830,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1247,8 +1247,8 @@
       "market": "KOSDAQ",
       "comment": "노랑풍선 네서청",
       "priceAtComment": 3620,
-      "latestPrice": 4120,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3925,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1262,7 +1262,7 @@
       "comment": "바쁜 직장인은 마니커에프앤지 조금씩 모아가기",
       "priceAtComment": 2200,
       "latestPrice": 1692,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1275,8 +1275,8 @@
       "market": "KOSDAQ",
       "comment": "티앤이코리아 상한가 네상지",
       "priceAtComment": 19380,
-      "latestPrice": 20500,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 22100,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1289,8 +1289,8 @@
       "market": "KOSDAQ",
       "comment": "티앤이코리아 분매",
       "priceAtComment": 17220,
-      "latestPrice": 20500,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 22100,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1303,8 +1303,8 @@
       "market": "KOSPI",
       "comment": "바쁜 직장인은 CJ CGV 조금씩 모아가기",
       "priceAtComment": 5200,
-      "latestPrice": 5470,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 5330,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1317,8 +1317,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 크리에이츠 조금씩 모아가기",
       "priceAtComment": 5480,
-      "latestPrice": 5010,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 5120,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1331,8 +1331,8 @@
       "market": "KOSPI",
       "comment": "한국주강 분매",
       "priceAtComment": 2670,
-      "latestPrice": 2310,
-      "latestCheckedAt": "2026-12-16 15:15",
+      "latestPrice": 2385,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1345,8 +1345,8 @@
       "market": "KOSDAQ",
       "comment": "한싹 네상지",
       "priceAtComment": 3630,
-      "latestPrice": 5150,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4560,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1359,8 +1359,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 서연탑메탈 조금씩 모아가기",
       "priceAtComment": 3285,
-      "latestPrice": 3145,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3155,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1373,8 +1373,8 @@
       "market": "KOSPI",
       "comment": "롯데렌탈은 공개매수가 떴기 때문에 혹시나 하신 분들은 전량매도",
       "priceAtComment": 58400,
-      "latestPrice": 58300,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 58200,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1387,8 +1387,8 @@
       "market": "KOSDAQ",
       "comment": "에스와이스틸텍 분매",
       "priceAtComment": 1630,
-      "latestPrice": 1676,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 1634,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1401,8 +1401,8 @@
       "market": "KOSDAQ",
       "comment": "파루 분매",
       "priceAtComment": 1415,
-      "latestPrice": 1148,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 1140,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1415,8 +1415,8 @@
       "market": "KOSPI",
       "comment": "화천기계 분매",
       "priceAtComment": 3670,
-      "latestPrice": 4310,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4015,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1429,8 +1429,8 @@
       "market": "KOSDAQ",
       "comment": "아시아경제 네상지",
       "priceAtComment": 1414,
-      "latestPrice": 1224,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 1210,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1443,8 +1443,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 백금T&A 조금씩 모아가기",
       "priceAtComment": 2490,
-      "latestPrice": 2910,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 3100,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1457,8 +1457,8 @@
       "market": "KOSDAQ",
       "comment": "한싹 상한가. 네상지",
       "priceAtComment": 3600,
-      "latestPrice": 5150,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 4560,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1471,8 +1471,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 인티큐브 조금씩 모아가기",
       "priceAtComment": 2925,
-      "latestPrice": 2805,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 2745,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1485,8 +1485,8 @@
       "market": "KOSDAQ",
       "comment": "지니언스의 신고가로 보안주가 강세를 보이고 있습니다. 한양증권 해킹사태도 있었고요. 다른 곳도 보안이 좋지 않아서 계속 터질거라고 봅니다",
       "priceAtComment": 31750,
-      "latestPrice": 72800,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 60500,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1499,8 +1499,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 나노신소재 조금씩 모아가기",
       "priceAtComment": 66500,
-      "latestPrice": 84200,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 82700,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1513,8 +1513,8 @@
       "market": "KOSPI",
       "comment": "삼전하닉 위주로 가져가시기 바랍니다.",
       "priceAtComment": 226000,
-      "latestPrice": 171700,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 174000,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1527,8 +1527,8 @@
       "market": "KOSPI",
       "comment": "삼전하닉 위주로 가져가시기 바랍니다.",
       "priceAtComment": 1451000,
-      "latestPrice": 1155000,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 1176000,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1541,8 +1541,8 @@
       "market": "KOSPI",
       "comment": "삼성은 증여세 이슈 때문에 눌리지만 어쨌든 내년에 전세계에서 가장 돈을 많이 버는 회사가 됩니다. 하이닉스는 오늘부터 다시 주식 매입에 들어갔고요. 저는 지금이 상당한 저평가라고 판단합니다. 부자들은 이럴때 큰 돈 베팅해서 오래 인내하고 기다립니다. 변동성이 커졌을 뿐입니다",
       "priceAtComment": 1441000,
-      "latestPrice": 1155000,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 1176000,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1555,8 +1555,8 @@
       "market": "KOSPI",
       "comment": "삼성은 증여세 이슈 때문에 눌리지만 어쨌든 내년에 전세계에서 가장 돈을 많이 버는 회사가 됩니다. 하이닉스는 오늘부터 다시 주식 매입에 들어갔고요. 저는 지금이 상당한 저평가라고 판단합니다. 부자들은 이럴때 큰 돈 베팅해서 오래 인내하고 기다립니다. 변동성이 커졌을 뿐입니다",
       "priceAtComment": 224250,
-      "latestPrice": 171700,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 174000,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1569,8 +1569,8 @@
       "market": "KOSDAQ",
       "comment": "바쁜 직장인은 메쥬 조금씩 모아가기",
       "priceAtComment": 15680,
-      "latestPrice": 14950,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 15480,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     },
     {
@@ -1583,8 +1583,8 @@
       "market": "KOSDAQ",
       "comment": "빅텍 분매",
       "priceAtComment": 3140,
-      "latestPrice": 2830,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 2840,
+      "latestCheckedAt": "2026-12-16 15:41",
       "priceBasis": "5분봉"
     }
   ]
