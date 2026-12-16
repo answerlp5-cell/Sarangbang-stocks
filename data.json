@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:41:00+09:00",
+  "updatedAt": "2026-12-16T15:15:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
@@ -1331,8 +1331,8 @@
       "market": "KOSPI",
       "comment": "한국주강 분매",
       "priceAtComment": 2670,
-      "latestPrice": 2625,
-      "latestCheckedAt": "2026-12-15 15:41",
+      "latestPrice": 2310,
+      "latestCheckedAt": "2026-12-16 15:15",
       "priceBasis": "5분봉"
     },
     {
