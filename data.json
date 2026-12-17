@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-16T15:41:00+09:00",
+  "updatedAt": "2026-12-17T09:25:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-17",
+      "time": "09:07",
+      "articleId": 6899,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/17)",
+      "name": "딜리셔스",
+      "code": "483350",
+      "market": "KOSDAQ",
+      "comment": "딜리셔스 분매",
+      "priceAtComment": 2365,
+      "latestPrice": 2440,
+      "latestCheckedAt": "2026-12-17 09:23",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-16",
       "time": "14:40",
