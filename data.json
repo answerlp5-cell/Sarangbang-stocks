@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-17T13:27:00+09:00",
+  "updatedAt": "2026-12-17T14:53:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-17",
+      "time": "14:48",
+      "articleId": 6899,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/17)",
+      "name": "하나에어로",
+      "code": "271160",
+      "market": "KOSDAQ",
+      "comment": "하나에어로 네서청",
+      "priceAtComment": 7480,
+      "latestPrice": 7480,
+      "latestCheckedAt": "2026-12-17 14:53",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-17",
       "time": "13:22",
@@ -575,8 +589,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 분매",
       "priceAtComment": 8250,
-      "latestPrice": 6690,
-      "latestCheckedAt": "2026-12-16 15:41",
+      "latestPrice": 7480,
+      "latestCheckedAt": "2026-12-17 14:53",
       "priceBasis": "1분봉"
     },
     {
@@ -687,8 +701,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 전량매도",
       "priceAtComment": 9420,
-      "latestPrice": 6690,
-      "latestCheckedAt": "2026-12-16 15:41",
+      "latestPrice": 7480,
+      "latestCheckedAt": "2026-12-17 14:53",
       "priceBasis": "1분봉"
     },
     {
@@ -799,8 +813,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 전량매도",
       "priceAtComment": 7420,
-      "latestPrice": 6690,
-      "latestCheckedAt": "2026-12-16 15:41",
+      "latestPrice": 7480,
+      "latestCheckedAt": "2026-12-17 14:53",
       "priceBasis": "1분봉"
     },
     {
@@ -841,8 +855,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 네상지",
       "priceAtComment": 6940,
-      "latestPrice": 6690,
-      "latestCheckedAt": "2026-12-16 15:41",
+      "latestPrice": 7480,
+      "latestCheckedAt": "2026-12-17 14:53",
       "priceBasis": "1분봉"
     },
     {
@@ -869,8 +883,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 네서청",
       "priceAtComment": 6580,
-      "latestPrice": 6690,
-      "latestCheckedAt": "2026-12-16 15:41",
+      "latestPrice": 7480,
+      "latestCheckedAt": "2026-12-17 14:53",
       "priceBasis": "1분봉"
     },
     {
@@ -911,8 +925,8 @@
       "market": "KOSDAQ",
       "comment": "하나에어로 분매",
       "priceAtComment": 5470,
-      "latestPrice": 6690,
-      "latestCheckedAt": "2026-12-16 15:41",
+      "latestPrice": 7480,
+      "latestCheckedAt": "2026-12-17 14:53",
       "priceBasis": "네이버 1분봉"
     },
     {
