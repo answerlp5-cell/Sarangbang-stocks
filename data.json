@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-17T09:26:00+09:00",
+  "updatedAt": "2026-12-17T12:46:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-17",
+      "time": "12:42",
+      "articleId": 6899,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/17)",
+      "name": "웹스",
+      "code": "196700",
+      "market": "KOSDAQ",
+      "comment": "웹스 전량매도",
+      "priceAtComment": 1726,
+      "latestPrice": 1722,
+      "latestCheckedAt": "2026-12-17 12:45",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-17",
       "time": "09:07",
@@ -86,8 +100,8 @@
       "market": "KOSDAQ",
       "comment": "웹스 네서청",
       "priceAtComment": 1380,
-      "latestPrice": 1332,
-      "latestCheckedAt": "2026-12-16 15:41",
+      "latestPrice": 1722,
+      "latestCheckedAt": "2026-12-17 12:45",
       "priceBasis": "1분봉"
     },
     {
