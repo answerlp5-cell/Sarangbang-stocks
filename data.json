@@ -1,11 +1,39 @@
 {
-  "updatedAt": "2026-12-18T15:41:00+09:00",
+  "updatedAt": "2026-12-21T09:06:30+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-21",
+      "time": "09:05",
+      "articleId": 6909,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/21)",
+      "name": "씨어스",
+      "code": "458870",
+      "market": "KOSDAQ",
+      "comment": "씨어스 네서청",
+      "priceAtComment": 22800,
+      "latestPrice": 22750,
+      "latestCheckedAt": "2026-12-21 09:06",
+      "priceBasis": "1분봉"
+    },
+    {
+      "date": "2026-12-21",
+      "time": "09:03",
+      "articleId": 6909,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/21)",
+      "name": "엠비디",
+      "code": "498150",
+      "market": "KOSDAQ",
+      "comment": "엠비디 보유금지",
+      "priceAtComment": 6160,
+      "latestPrice": 6160,
+      "latestCheckedAt": "2026-12-21 09:06",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-18",
       "time": "09:23",
@@ -30,8 +58,8 @@
       "market": "KOSDAQ",
       "comment": "엠비디 전량매도",
       "priceAtComment": 4250,
-      "latestPrice": 4745,
-      "latestCheckedAt": "2026-12-18 15:41",
+      "latestPrice": 6160,
+      "latestCheckedAt": "2026-12-21 09:06",
       "priceBasis": "1분봉"
     },
     {
@@ -352,8 +380,8 @@
       "market": "KOSDAQ",
       "comment": "엠비디 네상지로 변경",
       "priceAtComment": 3965,
-      "latestPrice": 4745,
-      "latestCheckedAt": "2026-12-18 15:41",
+      "latestPrice": 6160,
+      "latestCheckedAt": "2026-12-21 09:06",
       "priceBasis": "1분봉"
     },
     {
@@ -366,8 +394,8 @@
       "market": "KOSDAQ",
       "comment": "엠비디 네서청",
       "priceAtComment": 3965,
-      "latestPrice": 4745,
-      "latestCheckedAt": "2026-12-18 15:41",
+      "latestPrice": 6160,
+      "latestCheckedAt": "2026-12-21 09:06",
       "priceBasis": "1분봉"
     },
     {
@@ -380,8 +408,8 @@
       "market": "KOSDAQ",
       "comment": "엠비디 분매",
       "priceAtComment": 3365,
-      "latestPrice": 4745,
-      "latestCheckedAt": "2026-12-18 15:41",
+      "latestPrice": 6160,
+      "latestCheckedAt": "2026-12-21 09:06",
       "priceBasis": "1분봉"
     },
     {
