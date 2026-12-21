@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-21T09:06:30+09:00",
+  "updatedAt": "2026-12-21T14:16:30+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-21",
+      "time": "13:49",
+      "articleId": 6909,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/21)",
+      "name": "레메디",
+      "code": "387690",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 레메디 조금씩 모아가기",
+      "priceAtComment": 10230,
+      "latestPrice": 10170,
+      "latestCheckedAt": "2026-12-21 14:16",
+      "priceBasis": "1분봉"
+    },
     {
       "date": "2026-12-21",
       "time": "09:05",
