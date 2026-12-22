@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-21T15:42:00+09:00",
+  "updatedAt": "2026-12-22T14:57:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-22",
+      "time": "14:53",
+      "articleId": 6914,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/22)",
+      "name": "그린생명과학",
+      "code": "114450",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 그린생명과학 조금씩 모아가기",
+      "priceAtComment": 2320,
+      "latestPrice": 2325,
+      "latestCheckedAt": "2026-12-22 14:56",
+      "priceBasis": "직전 1분봉(14:52)"
+    },
     {
       "date": "2026-12-21",
       "time": "13:49",
