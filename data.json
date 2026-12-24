@@ -1,11 +1,53 @@
 {
-  "updatedAt": "2026-12-23T15:41:00+09:00",
+  "updatedAt": "2026-12-24T09:27:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-24",
+      "time": "09:26",
+      "articleId": 6924,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/24)",
+      "name": "비상교육",
+      "code": "100220",
+      "market": "KOSPI",
+      "comment": "바쁜 직장인은 비상교육 조금씩 모아가기",
+      "priceAtComment": 5300,
+      "latestPrice": 5300,
+      "latestCheckedAt": "2026-12-24 09:27",
+      "priceBasis": "1분봉(09:26)"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:25",
+      "articleId": 6924,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/24)",
+      "name": "알피바이오",
+      "code": "314140",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 알피바이오 조금씩 모아가기",
+      "priceAtComment": 5780,
+      "latestPrice": 5840,
+      "latestCheckedAt": "2026-12-24 09:27",
+      "priceBasis": "1분봉(09:24, 09:25 체결 없음)"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:25",
+      "articleId": 6924,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/24)",
+      "name": "HB인베스트먼트",
+      "code": "440290",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 hb인베스트먼트 조금씩 모아가기",
+      "priceAtComment": 1649,
+      "latestPrice": 1649,
+      "latestCheckedAt": "2026-12-24 09:27",
+      "priceBasis": "1분봉(09:25)"
+    },
     {
       "date": "2026-12-23",
       "time": "09:33",
