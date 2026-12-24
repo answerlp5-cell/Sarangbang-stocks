@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-24T09:27:00+09:00",
+  "updatedAt": "2026-12-24T11:16:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-24",
+      "time": "11:05",
+      "articleId": 6924,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/24)",
+      "name": "LG씨엔에스",
+      "code": "064400",
+      "market": "KOSPI",
+      "comment": "LG씨엔에스 분매",
+      "priceAtComment": 104900,
+      "latestPrice": 104000,
+      "latestCheckedAt": "2026-12-24 11:16",
+      "priceBasis": "1분봉(11:05)"
+    },
     {
       "date": "2026-12-24",
       "time": "09:26",
