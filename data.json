@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-24T15:41:19+09:00",
+  "updatedAt": "2026-12-28T11:57:00+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-28",
+      "time": "11:56",
+      "articleId": 6929,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/28)",
+      "name": "서린바이오",
+      "code": "038070",
+      "market": "KOSDAQ",
+      "comment": "바쁜 직장인은 서린바이오 조금씩 모아가기",
+      "priceAtComment": 4190,
+      "latestPrice": 4190,
+      "latestCheckedAt": "2026-12-28 11:57",
+      "priceBasis": "직전 1분봉(11:55, 11:56 체결 미집계)"
+    },
     {
       "date": "2026-12-24",
       "time": "11:05",
