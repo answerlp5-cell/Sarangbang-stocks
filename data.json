@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2026-12-28T11:57:00+09:00",
+  "updatedAt": "2026-12-28T13:25:30+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-28",
+      "time": "12:42",
+      "articleId": 6929,
+      "articleTitle": "대한민국 최고의 주식 사랑방(26/12/28)",
+      "name": "미래에셋벤처투자",
+      "code": "100790",
+      "market": "KOSDAQ",
+      "comment": "미래에셋벤처투자 네서청",
+      "priceAtComment": 25250,
+      "latestPrice": 24900,
+      "latestCheckedAt": "2026-12-28 13:25",
+      "priceBasis": "1분봉(12:42)"
+    },
     {
       "date": "2026-12-28",
       "time": "11:56",
