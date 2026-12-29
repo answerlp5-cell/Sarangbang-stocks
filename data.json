@@ -1,11 +1,24 @@
 {
-  "updatedAt": "2026-12-29T09:49:22+09:00",
+  "updatedAt": "2026-12-29T12:14:20+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-29",
+      "time": "12:07",
+      "articleId": 6934,
+      "name": "동방메디컬",
+      "code": "240550",
+      "market": "KOSDAQ",
+      "comment": "동방메디컬 네서청",
+      "priceAtComment": 7480,
+      "latestPrice": 7480,
+      "latestCheckedAt": "2026-12-29T12:14:20+09:00",
+      "priceBasis": "1분봉(12:07)"
+    },
     {
       "date": "2026-12-29",
       "time": "09:41",
