@@ -1,11 +1,24 @@
 {
-  "updatedAt": "2026-12-29T09:18:20+09:00",
+  "updatedAt": "2026-12-29T09:49:22+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-29",
+      "time": "09:41",
+      "articleId": 6934,
+      "name": "인터엑스",
+      "code": "480200",
+      "market": "KOSDAQ",
+      "comment": "인터엑스 분매",
+      "priceAtComment": 14170,
+      "latestPrice": 14240,
+      "latestCheckedAt": "2026-12-29T09:49:22+09:00",
+      "priceBasis": "1분봉(09:41)"
+    },
     {
       "date": "2026-12-29",
       "time": "09:18",
