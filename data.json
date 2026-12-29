@@ -1,11 +1,24 @@
 {
-  "updatedAt": "2026-12-29T09:06:18+09:00",
+  "updatedAt": "2026-12-29T09:18:20+09:00",
   "source": {
     "cafeId": "30005705",
     "cafeName": "멤버십라운지",
     "board": "사랑방"
   },
   "records": [
+    {
+      "date": "2026-12-29",
+      "time": "09:18",
+      "articleId": 6934,
+      "name": "매드업",
+      "code": "0039P0",
+      "market": "KOSDAQ",
+      "comment": "매드업",
+      "priceAtComment": 14620,
+      "latestPrice": 14620,
+      "latestCheckedAt": "2026-12-29T09:18:20+09:00",
+      "priceBasis": "1분봉(09:18)"
+    },
     {
       "date": "2026-12-29",
       "time": "09:04",
